@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+
+# Data files (usually too large for git)
+data/*.parquet
+data/*.csv
+*.parquet
+
+# Models and results (can be regenerated)
+models/*.pkl
+models/*.joblib
+results/*.csv
+results/*.png
+results/*.pdf
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables
+.env
+*.env
+
